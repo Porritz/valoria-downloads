@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.2",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.2.exe",
-  "sha256": "e5ff95747c5c3966a7eddb4bf99f87def581c9190205bad5fa5eb1e442d16d19",
-  "tamanho": 58954130,
+  "versao": "0.1.3",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.3.exe",
+  "sha256": "13edefa2f1a0ff9aed1a14cb4674d370ca80ea7f9abd522c7b7c5f7ba2a2d285",
+  "tamanho": 58991559,
   "servidor": "wss://52.15.108.58",
-  "notas": "Peso da bolsa em níveis, corpo que fica no mapa quando a conexão cai e correções de itens e magias."
+  "notas": "Party: experiência, prata e itens agora são divididos entre todos que lutam juntos, mesmo quando cada um ataca um monstro diferente."
 }
