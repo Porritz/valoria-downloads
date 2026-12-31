@@ -1,6 +1,6 @@
 # Valoria
 
-**[Baixar o Valoria 0.1.4 para Windows](https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.4.exe)** (56 MB)
+**[Baixar o Valoria 0.1.5 para Windows](https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.5.exe)** (56 MB)
 
 1. Abra o arquivo baixado e instale. Se o Windows mostrar um aviso azul, clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital.
 2. No jogo, clique em **Jogar online** e depois em **Criar conta com código de convite**. Quem convidou você passa o código.

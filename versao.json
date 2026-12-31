@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.4",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.4.exe",
-  "sha256": "425c5740adb5937cd234d527a5cea25a72c6741a4a6e838515684144852e0620",
-  "tamanho": 58988407,
+  "versao": "0.1.5",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.5.exe",
+  "sha256": "dd8283ed6b7d12a5bb97e0aa00fbf59593bf4d9c40b6260dd5047459ddff772c",
+  "tamanho": 58998118,
   "servidor": "wss://52.15.108.58",
-  "notas": "Party: a experiência é dividida entre todos que estão online, em qualquer mapa; prata e itens, entre quem luta por perto. A lista mostra o mapa certo e a party continua se o servidor reiniciar. Qualquer item pode ser desmontado. Magias de movimento vão para onde o mouse aponta. Cajados de healer curam mais os amigos, inclusive em área."
+  "notas": "Agora só online. Capa: devolve de 20% a 25% da energia de cada magia. Clique em um NPC de Aurora, ou nele no mapa, e o boneco vai até lá. Forja: o tier mostrado é o fabricado. Tiers: 4.4 = 5.0 e 4.5 = 5.1; do 5 ao 9 os itens .0 ficaram mais fortes, e a maioria dos .1 a .5 perde poder."
 }
