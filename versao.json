@@ -1,8 +1,13 @@
 {
-  "versao": "0.1.8",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.8.exe",
-  "sha256": "a6d326bf1dfd04f7f0e27a67c58399a8cfad72ded1f80fd8da5d372464367853",
-  "tamanho": 62805530,
+  "versao": "0.2.0",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.0.exe",
+  "sha256": "64e4e31eb32e3d7ec9d0cda2c9e8b46b6901f6e6ca4a1201fd4fe552f42e330e",
+  "tamanho": 63011164,
   "servidor": "wss://52.15.108.58",
-  "notas": "Facções de verdade: crie a sua com bandeira e sigla, convide jogadores e mostre a bandeira na capa. Quem já tem facção escolhe a sigla e a bandeira de graça.\nClique em qualquer mapa na aba Mundo para ver passagens, masmorras, fortes e monstros.\nSe você sair do círculo, a montaria é recolhida e precisa ser chamada de novo. Dentro do círculo e fora de combate, você monta na hora.\nA versão do jogo aparece no canto da tela."
+  "notas": "Valoria chega ao Mac, com atualização automática. O personagem não fica mais preso ao entrar em masmorras ou atravessar passagens. Quem estiver preso em um vão volta sozinho para o caminho.",
+  "mac": {
+    "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.0.zip",
+    "sha256": "ecf92ba9fb5d15ad93b01fbeefa517f1c40950a25c9fdf643386e0b650986531",
+    "tamanho": 97384236
+  }
 }
