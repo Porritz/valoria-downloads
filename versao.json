@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.7",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.7.exe",
-  "sha256": "e846ebc25037ba8ac29d659254a30bf41e6d57f04c51d46702cfac479445f822",
-  "tamanho": 59016625,
+  "versao": "0.1.8",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.8.exe",
+  "sha256": "a6d326bf1dfd04f7f0e27a67c58399a8cfad72ded1f80fd8da5d372464367853",
+  "tamanho": 62805530,
   "servidor": "wss://52.15.108.58",
-  "notas": "O jogo abre direto no login, com Opções e Sair do jogo no canto da tela."
+  "notas": "Facções de verdade: crie a sua com bandeira e sigla, convide jogadores e mostre a bandeira na capa. Quem já tem facção escolhe a sigla e a bandeira de graça.\nClique em qualquer mapa na aba Mundo para ver passagens, masmorras, fortes e monstros.\nSe você sair do círculo, a montaria é recolhida e precisa ser chamada de novo. Dentro do círculo e fora de combate, você monta na hora.\nA versão do jogo aparece no canto da tela."
 }
