@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.3",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.3.exe",
-  "sha256": "13edefa2f1a0ff9aed1a14cb4674d370ca80ea7f9abd522c7b7c5f7ba2a2d285",
-  "tamanho": 58991559,
+  "versao": "0.1.4",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.4.exe",
+  "sha256": "425c5740adb5937cd234d527a5cea25a72c6741a4a6e838515684144852e0620",
+  "tamanho": 58988407,
   "servidor": "wss://52.15.108.58",
-  "notas": "Party: experiência, prata e itens agora são divididos entre todos que lutam juntos, mesmo quando cada um ataca um monstro diferente."
+  "notas": "Party: a experiência é dividida entre todos que estão online, em qualquer mapa; prata e itens, entre quem luta por perto. A lista mostra o mapa certo e a party continua se o servidor reiniciar. Qualquer item pode ser desmontado. Magias de movimento vão para onde o mouse aponta. Cajados de healer curam mais os amigos, inclusive em área."
 }
