@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.5",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.5.exe",
-  "sha256": "dd8283ed6b7d12a5bb97e0aa00fbf59593bf4d9c40b6260dd5047459ddff772c",
-  "tamanho": 58998118,
+  "versao": "0.1.6",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.6.exe",
+  "sha256": "9f2523854352c17719b90183284c3ee944b34ec87b4d3806a37b2f041a4a2df8",
+  "tamanho": 59015845,
   "servidor": "wss://52.15.108.58",
-  "notas": "Agora só online. Capa: devolve de 20% a 25% da energia de cada magia. Clique em um NPC de Aurora, ou nele no mapa, e o boneco vai até lá. Forja: o tier mostrado é o fabricado. Tiers: 4.4 = 5.0 e 4.5 = 5.1; do 5 ao 9 os itens .0 ficaram mais fortes, e a maioria dos .1 a .5 perde poder."
+  "notas": "Montarias têm vida e um círculo: o peso extra só vale montado ou dentro dele. Se ela cair, você perde o peso extra até ela se recuperar. Búfalo de Carga. Trocar de mapa não desmonta; montado, sem magias. Painel novo, com rosto e itens, e asas de vida e energia. Mapa do mundo com zona vermelha, onde se perde os itens. Protegido ou invisível, você se vê transparente. Missão nova: O peixe da taverna. O Prisioneiro saiu das masmorras."
 }
