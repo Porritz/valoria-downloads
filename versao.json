@@ -1,8 +1,8 @@
 {
-  "versao": "0.1.6",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.6.exe",
-  "sha256": "9f2523854352c17719b90183284c3ee944b34ec87b4d3806a37b2f041a4a2df8",
-  "tamanho": 59015845,
+  "versao": "0.1.7",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.1.7.exe",
+  "sha256": "e846ebc25037ba8ac29d659254a30bf41e6d57f04c51d46702cfac479445f822",
+  "tamanho": 59016625,
   "servidor": "wss://52.15.108.58",
-  "notas": "Montarias têm vida e um círculo: o peso extra só vale montado ou dentro dele. Se ela cair, você perde o peso extra até ela se recuperar. Búfalo de Carga. Trocar de mapa não desmonta; montado, sem magias. Painel novo, com rosto e itens, e asas de vida e energia. Mapa do mundo com zona vermelha, onde se perde os itens. Protegido ou invisível, você se vê transparente. Missão nova: O peixe da taverna. O Prisioneiro saiu das masmorras."
+  "notas": "O jogo abre direto no login, com Opções e Sair do jogo no canto da tela."
 }
