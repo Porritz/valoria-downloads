@@ -1,13 +1,13 @@
 {
-  "versao": "0.2.0",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.0.exe",
-  "sha256": "64e4e31eb32e3d7ec9d0cda2c9e8b46b6901f6e6ca4a1201fd4fe552f42e330e",
-  "tamanho": 63011164,
+  "versao": "0.2.1",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.1.exe",
+  "sha256": "336e9a8c13aed71b95d167801069170729d48890fed7f4e1ffa3471d7b5ce1bf",
+  "tamanho": 63015811,
   "servidor": "wss://52.15.108.58",
-  "notas": "Valoria chega ao Mac, com atualização automática. O personagem não fica mais preso ao entrar em masmorras ou atravessar passagens. Quem estiver preso em um vão volta sozinho para o caminho.",
+  "notas": "Cinco tipos de capa, cada um com aparência e especialização próprias. Monstros do tier 4 em diante batem mais forte. O loot só é pego quando você clica nele. Desmontar funciona de novo na segunda vez, e a missão Derrube o forte conta a vitória. O líder pode fechar a facção, e a sigla aceita minúsculas, acentos e números.",
   "mac": {
-    "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.0.zip",
-    "sha256": "ecf92ba9fb5d15ad93b01fbeefa517f1c40950a25c9fdf643386e0b650986531",
-    "tamanho": 97384236
+    "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.1.zip",
+    "sha256": "baa010f9fd7ebc2e037275cba8d7b03a149d7cf390dd15b94f28431a6dafe075",
+    "tamanho": 97397587
   }
 }
