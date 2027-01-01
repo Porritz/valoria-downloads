@@ -6,9 +6,8 @@
   "servidor": "wss://52.15.108.58",
   "notas": "Visual novo no jogo todo: monstros, animais, montarias, mascotes, armaduras, armas, árvores e construções foram refeitos com mais detalhe.",
   "mac": {
-    "versao": "0.2.1",
-    "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.1.zip",
-    "sha256": "baa010f9fd7ebc2e037275cba8d7b03a149d7cf390dd15b94f28431a6dafe075",
-    "tamanho": 97397587
+    "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.2.zip",
+    "sha256": "4d832e6d966baacb62c108a0423ca512a32feb49adbfea96cc02705cbfef1cc5",
+    "tamanho": 103607715
   }
 }
