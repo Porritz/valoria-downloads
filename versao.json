@@ -1,11 +1,12 @@
 {
-  "versao": "0.2.1",
-  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.1.exe",
-  "sha256": "336e9a8c13aed71b95d167801069170729d48890fed7f4e1ffa3471d7b5ce1bf",
-  "tamanho": 63015811,
+  "versao": "0.2.2",
+  "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.2.exe",
+  "sha256": "4547a9c04c5e0f463ac0ecf8b5ed60aaa40a76a196a2607ff82aac1fa7809b8a",
+  "tamanho": 71325715,
   "servidor": "wss://52.15.108.58",
-  "notas": "Cinco tipos de capa, cada um com aparência e especialização próprias. Monstros do tier 4 em diante batem mais forte. O loot só é pego quando você clica nele. Desmontar funciona de novo na segunda vez, e a missão Derrube o forte conta a vitória. O líder pode fechar a facção, e a sigla aceita minúsculas, acentos e números.",
+  "notas": "Visual novo no jogo todo: monstros, animais, montarias, mascotes, armaduras, armas, árvores e construções foram refeitos com mais detalhe.",
   "mac": {
+    "versao": "0.2.1",
     "url": "https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Mac-Pre-Alpha-0.2.1.zip",
     "sha256": "baa010f9fd7ebc2e037275cba8d7b03a149d7cf390dd15b94f28431a6dafe075",
     "tamanho": 97397587

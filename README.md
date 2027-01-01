@@ -1,10 +1,10 @@
 # Valoria
 
-A versão atual é a Pre-Alpha 0.2.1.
+A versão atual é a Pre-Alpha 0.2.2 no Windows e a 0.2.1 no Mac. As duas jogam juntas, e a 0.2.2 para Mac sai em seguida.
 
 ## Windows
 
-**[Baixar para Windows](https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.1.exe)** (60 MB)
+**[Baixar para Windows](https://github.com/Porritz/valoria-downloads/raw/main/Valoria-Pre-Alpha-0.2.2.exe)** (68 MB)
 
 Abra o arquivo baixado e instale. Se aparecer um aviso azul, clique em **Mais informações** e em **Executar assim mesmo**: o instalador não tem assinatura digital.
 
